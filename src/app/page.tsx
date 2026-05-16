@@ -70,7 +70,7 @@ export default function LandingPage() {
           href: "#features",
         },
       ]}
-      imageSrc="http://img.b2bpic.net/free-photo/beach-sunset_649448-3188.jpg"
+      imageSrc="http://img.b2bpic.net/free-photo/beach-sunset_649448-3188.jpg?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -109,7 +109,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/beach-sunset_649448-3188.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/beach-sunset_649448-3188.jpg?_wi=2",
           imageAlt: "resort swimming pool serene",
         },
         {
@@ -149,7 +149,7 @@ export default function LandingPage() {
             },
           ],
           reverse: false,
-          imageSrc: "http://img.b2bpic.net/free-photo/view-tank-container-water-storage_23-2151748288.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-tank-container-water-storage_23-2151748288.jpg?_wi=1",
           imageAlt: "resort swimming pool serene",
         },
       ]}
@@ -172,7 +172,7 @@ export default function LandingPage() {
           price: "$150/night",
           rating: 4.5,
           reviewCount: "120",
-          imageSrc: "http://img.b2bpic.net/free-photo/view-tank-container-water-storage_23-2151748288.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/view-tank-container-water-storage_23-2151748288.jpg?_wi=2",
         },
         {
           id: "r2",
